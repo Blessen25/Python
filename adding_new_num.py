@@ -1,7 +1,5 @@
 num = int(input("Enter a number: "))
-if num > 0:
-    print("The number is positive.")
-elif num < 0:
-    print("The number is negative.")
-else:
-    print("The number is zero.")
+add = 0
+new_num = int(input("Enter a number to add: "))
+add = num + new_num
+print("The sum of", num, "and", new_num, "is:", add)
