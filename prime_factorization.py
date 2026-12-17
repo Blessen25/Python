@@ -26,3 +26,11 @@ vector<int> primeFac(int n) {
     return res;
 }
 
+int main() {
+    int n = 100;
+    vector<int> result = primeFac(n);
+    for (int factor : result) {
+        cout << factor << " ";
+    }
+    return 0;
+}
